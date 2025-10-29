@@ -4,7 +4,7 @@ import axios from 'axios';
 const apiClient = axios.create({
   // 모든 요청에 기본적으로 포함될 기본 URL을 설정합니다.
   // 백엔드 서버의 주소입니다.
-  baseURL: 'http://localhost:5000/api',
+  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:5000/api',
 });
 
 // 요청 인터셉터(interceptor)를 설정합니다.
